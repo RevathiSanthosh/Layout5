@@ -1,0 +1,117 @@
+ body {
+      background: #f5f5f5;
+    }
+
+    /* Progress Bar */
+    .steps {
+      background: #1fa63c;
+      padding: 15px;
+      border-radius: 5px;
+    }
+
+    .step {
+      text-align: center;
+      color: #fff;
+      position: relative;
+    }
+
+    .step .circle {
+      width: 34px;
+      height: 34px;
+      background: #ffffff;
+      color: #1fa63c;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      margin: auto;
+    }
+
+    .step.completed .circle {
+      background: #ffffff;
+    }
+
+    .step.active .circle {
+      background: #d9f5df;
+    }
+
+    .step-title {
+      font-size: 12px;
+      margin-top: 5px;
+    }
+
+    .step::after {
+      content: "";
+      position: absolute;
+      top: 17px;
+      right: -50%;
+      width: 100%;
+      height: 3px;
+      background: rgba(255, 255, 255, 0.6);
+      z-index: 0;
+    }
+
+    .step:last-child::after {
+      display: none;
+    }
+
+    /* Transport Cards */
+    .transport-card {
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      padding: 30px;
+      transition: all 0.3s;
+      cursor: pointer;
+      background: #fff;
+    }
+
+    .transport-card:hover {
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .icon-circle {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      margin-bottom: 10px;
+      color: #fff;
+    }
+
+    .train {
+      background: #1fa63c;
+    }
+
+    .bus {
+      background: #ff7a00;
+    }
+.container-steps
+{
+    margin-top: 30x;
+}
+ .nav-buttons {
+      max-width: 700px !important;
+      margin: auto !important;
+    }
+
+    .btn-back {
+      border: 1px solid #bdbdbd !important;
+      background: #fff !important;
+      color: #000 !important;
+      min-width: 160px !important;
+    }
+
+    .btn-continue {
+      background: #1fa63c !important;
+      color: #fff !important;
+      min-width: 160px !important;
+    }
+
+    .btn-continue:hover {
+      background: #178a31 !important;
+      color: #fff !important;
+    }

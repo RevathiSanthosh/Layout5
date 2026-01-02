@@ -1,0 +1,78 @@
+.search-box {
+  width: 300px;
+  position: relative;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 10px 40px 10px 15px;
+  border: 2px solid #007BFF;
+  border-radius: 25px;
+  /* 👈 Rounded corners */
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.search-box input:focus {
+  border-color: #0056b3;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.6);
+}
+
+.search-box::after {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: #007BFF;
+  pointer-events: none;
+}
+
+nav {
+  align-items: center;
+  background-color: #333;
+  padding: 10px 20px;
+  background: white;
+  color: black;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  padding-left:15px;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 15px;
+
+}
+
+
+nav a {
+  text-decoration: none;
+  font-size: 20px;
+  color: black;
+  text-decoration: none;
+  font-weight: normal;
+  
+   margin-right: 70px;
+}
+
+
+nav a.active {
+  font-weight: bold;
+  /* Makes it bold */
+  text-decoration: underline;
+  /* Adds underline */
+  font-weight: bold;
+  /* Optional: highlight color */
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+  nav ul {
+    align-items: center;
+  }
+
+}
+

@@ -1,0 +1,123 @@
+.contactus-container h3
+{
+ color:black;
+ text-align: center;
+ padding-top: 20px;
+}
+.contatus-container
+{
+ 
+  padding-top: 40px !important;
+   box-shadow: 8px 8px 8px rgba(8, 8, 8, 0.6) !important;
+}
+.contactus-container-main h3
+{
+    text-align: center;
+    padding-top: 40px;
+}
+.contatus-sub1 h5
+{
+  padding-top:10px;
+  text-align: left;
+}
+.contatus-sub1
+{
+  padding-right: 30px;
+}
+.contatus-sub2
+{
+  background-color: rgb(11, 122, 11);
+}
+.contatus-sub2 h5
+{
+   color:white;
+  padding-left:60px;
+  padding-top:60px;
+  padding-right:60px;
+  padding-bottom:0px;
+}
+.contactus-container
+{
+  margin-top: 90px !important;
+  box-shadow: 8px 8px 8px rgba(8, 8, 8, 0.6) !important;
+}
+.text-content1 h4
+{
+  padding-top:40px;
+  padding-bottom: 50px;
+  padding-left: 40px;
+  text-align: left;
+}
+.text-content1 p
+{
+  padding-top:0px;
+  padding-bottom: 50px;
+  padding-left: 40px;
+  text-align: left;
+}
+.formContact
+{
+  justify-content: left;
+   box-shadow: 8px 8px 8px rgba(8, 8, 8, 0.6) !important;
+}
+.custom-col
+{
+  padding-left: 100px;
+  text-align: left;
+}
+
+  .form-group {
+    position: relative;
+    margin-bottom: 25px;
+    width: 300px;
+  }
+
+  input {
+    width: 100%;
+    padding: 12px 10px;
+    font-size: 16px;
+    border: 1px solid none;
+    border-radius: 6px;
+    background: #fff;
+    outline: none;
+  }
+
+  label {
+    /*position: absolute;*/
+    left: 12px;
+    top: 12px;
+    color: #666;
+    font-size: 16px;
+    pointer-events: none;
+    transition: 0.2s ease all;
+    background: #fff;
+   
+  }
+
+  /* When input is focused or has text */
+  input:focus + label,
+  input:not(:placeholder-shown) + label {
+    top: -8px;
+    left: 8px;
+    font-size: 12px;
+    /*color: #007BFF;*/
+  }
+
+  /* Optional focus styling */
+  input:focus {
+    /*border-color: #007BFF;*/
+    box-shadow: 6px 6px 6px rgba(2, 2, 2, 0.6);
+  }
+  .form-group label
+  {
+    text-align: left !important;
+  }
+  .form-group input, textarea
+  {
+     box-shadow: 8px 8px 8px rgba(8,8,8,0.6);
+     border: none;
+  }
+   .form-group .d-grid
+   {
+    padding-left: 100px;
+   }

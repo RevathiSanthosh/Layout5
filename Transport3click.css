@@ -1,0 +1,86 @@
+body {
+    background: #f4f6f8;
+    font-family: "Segoe UI", sans-serif;
+  }
+
+  .review-wrapper {
+    background: #fff;
+    padding: 32px 24px;
+    border-radius: 8px;
+  }
+
+  .transport-icon {
+    width: 44px;
+    height: 44px;
+    background: #1fa63d;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .green-card {
+    background: #1fa63d;
+    color: #fff;
+    border-radius: 6px;
+    padding: 18px;
+    height: 100%;
+  }
+
+  .green-card small {
+    opacity: 0.9;
+    font-size: 13px;
+  }
+
+  .green-card i {
+    margin-right: 6px;
+  }
+
+  .support-badge {
+    background: #e7f5ec;
+    color: #1f7a3f;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    display: inline-block;
+  }
+
+  .cta-btn {
+    background: #1fa63d;
+    color: #fff;
+    border-radius: 6px;
+    padding: 10px 32px;
+    font-weight: 500;
+  }
+
+  .cta-btn:hover {
+    background: #178a32;
+    color: #fff;
+  }
+
+  @media (max-width: 768px) {
+    .review-wrapper {
+      padding: 24px 16px;
+    }
+  }
+  .trans-type
+  {
+    text-align: left;
+    justify-content: left;
+    align-items:start;
+    padding-right:550px;
+  }
+  .contact-contain
+  {
+    padding-top: 45px;
+  }
+ .contact-contain h6,.mb-2
+  {
+    padding-bottom: 45px;
+  }
+  .cont-info
+  {
+    padding-top: 30px;
+  }

@@ -1,0 +1,41 @@
+
+  .exclusive-sub
+  {
+    background-color: #198f19;
+    box-shadow: 8px 8px 8px rgba(8, 8, 8, 0.6);
+    border-radius: 8px;
+  }
+
+.package-container1
+{
+  padding-top:30px;
+  padding-bottom: 30px;
+    gap: 100px;
+}
+.package-container-main1 .h3-head
+{
+    padding-top:40px;
+    text-align: center;
+}
+.package-container-main1
+{
+  text-align: center;
+  
+}
+
+.package-sub
+{
+    box-shadow: 8px 8px 8px rgba(8, 8, 8, 0.6);
+    padding-bottom: 30px;
+      /* border-radius: 8px;*/
+}
+.flex-class ul li
+{
+  text-align:left;
+}
+.package-sub p
+{
+ text-align: left !important;
+ padding-left: 10px;
+}
+
